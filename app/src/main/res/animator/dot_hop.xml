@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <objectAnimator
+        android:duration="170"
+        android:propertyName="translateY"
+        android:valueFrom="0"
+        android:valueTo="-12"
+        android:valueType="floatType" />
+    <objectAnimator
+        android:startOffset="170"
+        android:duration="170"
+        android:propertyName="translateY"
+        android:valueFrom="-12"
+        android:valueTo="0"
+        android:valueType="floatType" />
+    <objectAnimator
+        android:startOffset="340"
+        android:duration="140"
+        android:propertyName="translateY"
+        android:valueFrom="0"
+        android:valueTo="-7"
+        android:valueType="floatType" />
+    <objectAnimator
+        android:startOffset="480"
+        android:duration="140"
+        android:propertyName="translateY"
+        android:valueFrom="-7"
+        android:valueTo="0"
+        android:valueType="floatType" />
+</set>

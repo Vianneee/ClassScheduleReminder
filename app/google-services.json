@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "257530322295",
+    "project_id": "patanda-5dbdf",
+    "storage_bucket": "patanda-5dbdf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257530322295:android:59c117d2c5624d32f75572",
+        "android_client_info": {
+          "package_name": "com.example.classschedulereminder"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "257530322295-bboc8np7hac3msacpud0ih84oq1o47o9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.classschedulereminder",
+            "certificate_hash": "1a4620014cfb9e6ed2186f6b39eb637b79e5b085"
+          }
+        },
+        {
+          "client_id": "257530322295-5o3r1jtuo2dcnc4brtjsoe7hsbq6art8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARLjNbzsESwWXkWGyCOfdXoiveLOyaU3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "257530322295-5o3r1jtuo2dcnc4brtjsoe7hsbq6art8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

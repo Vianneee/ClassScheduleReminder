@@ -1,0 +1,6 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/splash_icon_vector">
+    <target
+        android:name="dot"
+        android:animation="@animator/dot_hop" />
+</animated-vector>
